@@ -1,0 +1,17 @@
+# Compiled binaries
+recrx482
+rx482-probe
+rx482-probe-static
+test_moonfish
+
+# Build & kbuild artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+.*.cmd
+.tmp_versions/
+Module.symvers
+modules.order
